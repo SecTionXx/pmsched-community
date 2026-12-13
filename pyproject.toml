@@ -1,0 +1,32 @@
+[project]
+name = "pmsched-community"
+version = "1.0.0"
+description = "Primavera P6-style CPM scheduling engine (WBS, activities, logic, calendars, constraints, baselines, Gantt) with a CLI and an MCP server for Hermes"
+readme = "README.md"
+license = "MIT"
+license-files = ["LICENSE"]
+requires-python = ">=3.10"
+
+dependencies = [
+    "mcp>=1.2,<2",
+    "matplotlib>=3.8",
+    "openpyxl>=3.1",
+    "starlette>=0.40,<2",
+    "uvicorn>=0.30,<1",
+]
+
+[project.optional-dependencies]
+dev = ["pytest>=8", "httpx>=0.27,<1"]
+
+[project.scripts]
+pmsched = "pmsched.cli:main"
+
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[tool.hatch.build.targets.wheel]
+packages = ["pmsched"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]

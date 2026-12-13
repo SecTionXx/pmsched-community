@@ -1,0 +1,25 @@
+<!doctype html>
+<html lang="th">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>pmsched — Project Scheduling</title>
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="/app.css">
+</head>
+<body>
+<header class="top">
+  <div class="brand"><b>pmsched</b></div>
+  <select id="project" title="Project"></select>
+  <nav class="tabs" id="tabs"></nav>
+  <div class="spacer"></div>
+  <label class="check" title="Run the CPM schedule after every edit"><input type="checkbox" id="auto"> Auto-schedule</label>
+  <select id="baseline" title="Baseline shown under the bars and used by the S-Curve"></select>
+  <button class="btn primary" id="run" title="Run the CPM schedule (Ctrl+Enter)">Schedule ▶</button>
+</header>
+<main id="view"></main>
+<aside class="inspector" id="inspector" aria-label="Activity details"></aside>
+<div id="toast" class="hidden"></div>
+<script src="/app.js"></script>
+</body>
+</html>

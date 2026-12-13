@@ -1,0 +1,16 @@
+/.venv/
+/data/
+/output/
+/dist/
+/build/
+.env*
+__pycache__/
+*.py[cod]
+*.db*
+*.sqlite*
+*.log
+*.egg-info/
+.pytest_cache/
+.DS_Store
+.mcp.json
+.hermes/
